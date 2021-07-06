@@ -2,4 +2,4 @@
 
 Entity relationship diagram for tables excluding friendships:
 
-![Entity relationship diagram for tables excluding friendships](/app/assets/images/ERD_excl_friendships.png)
+![ERD_excl_friendships](https://user-images.githubusercontent.com/62619601/124653031-b8afff00-de94-11eb-90da-36dc82f2f275.png)
